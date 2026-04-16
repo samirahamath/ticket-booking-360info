@@ -1,0 +1,11 @@
+vendor/
+composer.lock
+.DS_Store
+*.log
+application/config/database.php
+application/logs/*
+!application/logs/index.html
+*.swp
+*.swo
+*~
+.vscode/
